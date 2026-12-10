@@ -21,13 +21,8 @@ from langchain.chat_models import init_chat_model
 load_dotenv()  # langgraph dev loads ../../.env (see langgraph.json)
 
 # One model for the whole graph. Swap the string to use another provider.
-# MODEL = os.getenv("FOODIEDESK_MODEL", "openai:gpt-6.1-sol")
-model = init_chat_model("openai/gpt-6-luna-pro",
-                        api_key=os.environ["OPENROUTER_API_KEY"],
-                        model_provider="openrouter",
-                        base_url="https://openrouter.ai/api/v1",
-                        max_tokens=10000, temperature=0.0)
-
+MODEL = os.getenv("FOODIEDESK_MODEL", "openai:gpt-6.1-sol")
+model = init_chat_model(MODEL, temperature=0)
 
 # %% [data]
 # A tiny stand-in for FoodieDesk's order database.
