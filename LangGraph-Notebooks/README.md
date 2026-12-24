@@ -31,6 +31,7 @@ The running app is **FoodieDesk**, a food-delivery support desk (customer Mayank
 | | `04-hitl-time-travel/4.3_time_travel.ipynb` | replay, fork with `update_state`, `as_node`, interrupts during time travel |
 | | `04-hitl-time-travel/4.4_fault_tolerance.ipynb` | `RetryPolicy` and its defaults, `node_attempt`, idempotency keys, `error_handler`, timeouts, `set_node_defaults`, graceful shutdown |
 | | `04-hitl-time-travel/4.5_project_refund_desk.ipynb` | **project**: FoodieDesk Refund Desk: manager approval (Agent Chat UI card), safe retried payment, fork a decision |
+| **7 · Long-term memory in practice** | `07-long-term-memory/` | semantic, episodic and procedural memory for an OTC prematching desk, on `InMemoryStore`, Postgres and MongoDB (see its own `README.md`) |
 
 `projects/help_desk/`, `projects/complaint_desk/`, `projects/memory_desk/` and `projects/refund_desk/` are the module projects as runnable apps (code + `langgraph.json`) for Studio and Agent Chat UI.
 
