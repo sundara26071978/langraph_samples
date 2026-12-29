@@ -18,6 +18,7 @@ The running app is **FoodieDesk**, a food-delivery support desk (customer Mayank
 | | `01-foundations/1.4_project_help_desk.ipynb` | **project**: FoodieDesk Help Desk v1, run in the notebook, LangSmith, Studio and Agent Chat UI |
 | **2 · Control flow and patterns** | `02-control-flow/2.1_parallel_branches.ipynb` | sequences, super-steps, fan-out/fan-in, parallel writes and reducers, failing branches, three ways to join, multi-route branching, `max_concurrency` |
 | | `02-control-flow/2.2_send_and_command.ipynb` | `Send` map-reduce, what a worker sees, `Command(update, goto)`, why `Command[Literal[...]]` matters, choosing the right tool |
+| | `02-control-flow/2.2a_send_prematching.ipynb`, `2.2b_command_prematching.ipynb`, `2.2c_send_and_command_prematching.ipynb` | `Send`, then `Command`, then both together, explained slowly with one trade prematching example (no API key) |
 | | `02-control-flow/2.3_runtime_context.ipynb` | `context_schema`, `Runtime`, state vs context vs config, the missing-context gotcha, `execution_info` |
 | | `02-control-flow/2.4_workflow_patterns.ipynb` | prompt chaining, parallelization, routing, orchestrator-worker, evaluator-optimizer (the docs' examples, run) |
 | | `02-control-flow/2.5_project_complaint_desk.ipynb` | **project**: FoodieDesk Complaint Desk: parallel checks, `Send` per item, `Command`, VIP limit from context |
